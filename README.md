@@ -34,6 +34,16 @@ If you are not familiar with GitHub or coding, the easiest way to edit your resu
 4. **Use AI to help you**: You can edit the text yourself, or you can send your current CV to the chat and ask the AI (just like ChatGPT) to make the modifications for you.
 5. **Download the PDF**: Once you are happy with the result, you can generate and download your high-quality PDF directly from Prism!
 
+## 🤖 Use as an AI skill / plugin
+
+This repo is also a plugin with three [Agent Skills](https://agentskills.io): `create-resume`, `tailor-resume` and `build-pdf`.
+
+- **Claude Code**: `/plugin marketplace add celiobjunior/resume-template`, then `/plugin install resume@resume-template`.
+- **Claude app**: zip a folder from [`skills/`](skills/) and upload it under *Settings → Capabilities → Skills*.
+- **Other agents** (Codex, Gemini CLI, Cursor, Copilot…): copy the folders in `skills/` into the agent's skills directory.
+
+Then just ask: *"make my resume from this old CV"* or *"tailor my resume to this job"*.
+
 ## ❓ Frequently Asked Questions (FAQ)
 
 <details>
@@ -96,6 +106,16 @@ Se você não tem familiaridade com GitHub ou código, a maneira mais fácil de 
 3. **Cole e Edite**: Crie um arquivo no Prism e cole o código.
 4. **Use a IA a seu favor**: Você pode alterar o texto manualmente, ou pode enviar seu currículo atual no chat e pedir direto para a IA fazer as modificações para você, como num ChatGPT.
 5. **Baixe o PDF**: Para gerar o PDF de alta qualidade, é só baixar pelo próprio Prism!
+
+## 🤖 Usar como skill / plugin de IA
+
+Este repositório também é um plugin com três [Agent Skills](https://agentskills.io): `create-resume`, `tailor-resume` e `build-pdf`.
+
+- **Claude Code**: `/plugin marketplace add celiobjunior/resume-template` e depois `/plugin install resume@resume-template`.
+- **App do Claude**: compacte uma pasta de [`skills/`](skills/) em .zip e envie em *Configurações → Capacidades → Skills*.
+- **Outros agentes** (Codex, Gemini CLI, Cursor, Copilot…): copie as pastas de `skills/` para o diretório de skills do agente.
+
+Depois é só pedir: *"faça meu currículo a partir desse CV antigo"* ou *"adapte meu currículo para essa vaga"*.
 
 ## ❓ Perguntas Frequentes (FAQ)
 

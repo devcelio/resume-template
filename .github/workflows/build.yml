@@ -24,6 +24,16 @@ jobs:
         working-directory: resumes/pt-br
         run: pdflatex curriculo.tex
       
+      - name: Check skill templates are in sync
+        run: |
+          diff resumes/en/resume.tex skills/create-resume/templates/resume-en.tex
+          diff resumes/pt-br/curriculo.tex skills/create-resume/templates/curriculo-pt-br.tex
+
+      - name: Test build-pdf skill script
+        run: |
+          cp skills/create-resume/templates/resume-en.tex /tmp/skill-test.tex
+          bash skills/build-pdf/scripts/build.sh /tmp/skill-test.tex
+
       - name: Upload generated PDFs to GitHub Actions Artifacts
         uses: actions/upload-artifact@v4
         with:
