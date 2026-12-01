@@ -62,7 +62,7 @@ Then just ask: *"make my resume from this old CV"* or *"tailor my resume to this
 <details>
 <summary><strong>Where can I get help with what to write?</strong></summary>
 
-You can ask Prism's built-in AI directly! We have also included a `/prompts/` folder in this repository with some prompts that can help you write better bullet points for your experience using any AI.
+You can ask Prism's built-in AI directly, or install this repo as an AI plugin (see above) and ask your agent to write or tailor your resume.
 </details>
 
 <details>
@@ -82,7 +82,7 @@ While possible, **it is not recommended**. One of the main benefits of LaTeX is 
 
 If you are using **Prism**, you can simply download the generated PDF directly from their interface. 
 
-Alternatively, if you are familiar with GitHub, each push (upload of code) to the repository will automatically generate new PDFs via a workflow. You can download them from the "Actions" tab in GitHub.
+With the plugin installed, just ask your agent to generate the PDF (`build-pdf` skill), or compile locally with `pdflatex`.
 </details>
 
 ---
@@ -135,7 +135,7 @@ Depois é só pedir: *"faça meu currículo a partir desse CV antigo"* ou *"adap
 <details>
 <summary><strong>Onde consigo ajuda para escrever o conteúdo?</strong></summary>
 
-Você pode pedir diretamente para a IA integrada do Prism! Nós também incluímos uma pasta `/prompts/` neste repositório com alguns prompts que podem te ajudar a escrever melhores descrições usando qualquer IA.
+Você pode pedir diretamente para a IA integrada do Prism, ou instalar este repositório como plugin de IA (veja acima) e pedir ao seu agente para escrever ou adaptar seu currículo.
 </details>
 
 <details>
@@ -155,7 +155,7 @@ Embora seja possível, **não é recomendado**. Um dos principais benefícios do
 
 Se você estiver usando o **Prism**, basta baixar o PDF gerado diretamente pela interface deles.
 
-Alternativamente, se você tem familiaridade com o GitHub, para cada push (envio de código) no repositório, um fluxo de trabalho (workflow) gerará automaticamente novos PDFs. Você pode baixá-los na aba "Actions" (Ações).
+Com o plugin instalado, basta pedir ao seu agente para gerar o PDF (skill `build-pdf`), ou compilar localmente com `pdflatex`.
 </details>
 
 ---

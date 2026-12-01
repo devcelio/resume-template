@@ -1,14 +1,6 @@
 # Modelo de Currículo em Português
 
-Se você precisa de ajuda para criar frases impactantes para seu currículo, utilize o prompt disponível na pasta "prompts" e insira-o em um LLM (modelo de linguagem) para pedir sugestões. Recomendo fortemente que você tente primeiro escrever suas próprias ideias e, depois, peça ao agente sugestões de melhoria. Pedir para o agente criar todo o currículo do zero pode resultar em um texto genérico, facilmente identificado por recrutadores.
-
-Você pode fornecer ao agente algo como:
-
-> "Meu objetivo principal é encontrar vagas [internacionais, nacionais]. Tenho preferência por empresas [do Brasil, dos EUA, da Europa etc.], mas estou aberto(a) a oportunidades em [Brasil, EUA, Europa etc.].  
-> Atualmente, (trabalho como [sua função]) OU (sou estudante de [seu curso]), e busco vagas de [nível, ex: júnior, pleno, sênior] para [cargo desejado].  
-> Vamos revisar cada tópico do meu currículo para corrigir erros gramaticais e encontrar formas melhores de expressar o que escrevi. Quero que você foque no mercado profissional [brasileiro, internacional] e seja cuidadoso com a terminologia utilizada."
-
-Consulte também o arquivo [`../../prompts/prompt_pt-br.md`](../../prompts/prompt_pt-br.md) para um prompt detalhado e orientações específicas.
+Quer ajuda de IA? Instale este repositório como plugin (veja o README principal) e peça ao seu agente para escrever ou adaptar seu currículo. Escreva suas próprias ideias primeiro e deixe a IA lapidar: um currículo gerado do zero costuma soar genérico, e recrutadores percebem.
 
 ## Seções do Modelo
 
