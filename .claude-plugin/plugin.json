@@ -6,5 +6,6 @@
   "homepage": "https://github.com/devcelio/resume-template",
   "repository": "https://github.com/devcelio/resume-template",
   "license": "Apache-2.0",
-  "keywords": ["resume", "cv", "curriculo", "latex", "ats", "career"]
+  "keywords": ["resume", "cv", "curriculo", "latex", "ats", "career"],
+  "icon": "./assets/logo.png"
 }
