@@ -1,6 +1,6 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
-  "name": "resume",
+  "name": "latex-resume",
   "version": "1.0.0",
   "description": "Create, tailor and compile clean ATS-friendly LaTeX resumes (English and Brazilian Portuguese).",
   "author": { "name": "Celio B Junior", "url": "https://github.com/devcelio" },
@@ -8,9 +8,24 @@
   "repository": "https://github.com/devcelio/resume-template",
   "license": "Apache-2.0",
   "keywords": ["resume", "cv", "curriculo", "latex", "ats", "career"],
-  "logo": "assets/logo.png",
   "extensions": {
-    "com.openai": { "interface": { "logo": "./assets/logo.png" } },
+    "com.openai": {
+      "interface": {
+        "displayName": "LaTeX Resume Builder",
+        "shortDescription": "One-page LaTeX resumes",
+        "longDescription": "LaTeX Resume Builder writes, tailors and compiles one-page ATS-friendly LaTeX resumes. It includes three skills: create-resume builds a resume from an existing CV, a LinkedIn export or notes, using only facts you provide; tailor-resume adapts a resume to a job posting and shows what matches and what is missing; build-pdf compiles the .tex file to a one-page PDF and helps fix LaTeX errors. Templates are included in English and Brazilian Portuguese. PDF generation runs locally with Tectonic, latexmk or pdflatex if one of them is installed. Tectonic may download missing LaTeX packages from the internet. The plugin does not send your resume to a remote service of its own.",
+        "developerName": "Celio B Junior",
+        "category": "Productivity",
+        "logo": "./assets/logo.png",
+        "composerIcon": "./assets/logo.png",
+        "websiteURL": "https://devcelio.page",
+        "defaultPrompt": [
+          "Make my resume from this old CV",
+          "Tailor my resume to this job posting",
+          "Generate the PDF of my resume"
+        ]
+      }
+    },
     "com.github.copilot": { "logo": "assets/logo.png" }
   }
 }

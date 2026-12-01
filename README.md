@@ -1,6 +1,6 @@
 <div align="center">
 
-# 📄 Resume Skills
+# 📄 LaTeX Resume Builder
 
 **Agent skills that write, tailor and compile clean, ATS-friendly LaTeX resumes.**
 Works with Claude Code, Codex, GitHub Copilot, Gemini CLI, Grok, Cursor and any agent that supports [Agent Skills](https://agentskills.io).
@@ -29,7 +29,7 @@ Templates come in **English** (international roles) and **Brazilian Portuguese**
 
 ```bash
 /plugin marketplace add devcelio/resume-template
-/plugin install resume@resume-template
+/plugin install latex-resume@resume-template
 ```
 
 ### OpenAI Codex
@@ -38,13 +38,13 @@ Templates come in **English** (international roles) and **Brazilian Portuguese**
 codex plugin marketplace add devcelio/resume-template
 ```
 
-Then install **Resume Skills** from the Plugins directory.
+Then install **LaTeX Resume Builder** from the Plugins directory.
 
 ### GitHub Copilot CLI
 
 ```bash
 copilot plugin marketplace add devcelio/resume-template
-copilot plugin install resume@resume-template
+copilot plugin install latex-resume@resume-template
 ```
 
 ### Gemini CLI
@@ -70,6 +70,14 @@ brew install tectonic
 ```
 
 On Linux you can also use `sudo apt-get install texlive-latex-extra texlive-fonts-extra texlive-lang-portuguese`. If none is installed, the skill offers to install it for you.
+
+## What the plugin runs
+
+The skills work on your machine. `create-resume` and `tailor-resume` only edit text you provide, or a job posting you share. `build-pdf` compiles the `.tex` file locally with Tectonic, latexmk or pdflatex. Tectonic may download missing LaTeX packages from the internet. The plugin does not send your resume to a remote service of its own.
+
+## Support
+
+Open an issue at [github.com/devcelio/resume-template/issues](https://github.com/devcelio/resume-template/issues).
 
 ## Tips for better results
 

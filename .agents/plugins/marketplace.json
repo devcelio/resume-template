@@ -1,9 +1,9 @@
 {
   "name": "resume-template",
-  "interface": { "displayName": "Resume Skills" },
+  "interface": { "displayName": "LaTeX Resume Builder" },
   "plugins": [
     {
-      "name": "resume",
+      "name": "latex-resume",
       "source": { "source": "local", "path": "./" },
       "policy": { "installation": "AVAILABLE", "authentication": "ON_INSTALL" },
       "category": "Productivity"
