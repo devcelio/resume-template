@@ -11,4 +11,4 @@ description: Compile a LaTeX resume (.tex) into a one-page PDF and fix compile e
 
 If it spills onto a second page, tighten the content before shrinking margins. Weak bullets and lines that wrap by one or two words are the usual culprits. Compile errors are almost always unescaped `& % $ # _` in the text or a brace missing in a `\cventry`. Portuguese also needs the `texlive-lang-portuguese` package.
 
-If no LaTeX engine is installed, ask before installing one (`brew install tectonic` works on macOS), or point the user to [Prism](https://prism.openai.com/) or [Overleaf](https://www.overleaf.com/).
+If no LaTeX engine is installed, offer to install one and wait for the user's OK. Tectonic is the lightest option and fetches packages on its own: `brew install tectonic` on macOS, or the [install guide](https://tectonic-typesetting.github.io/en-US/install.html) for Windows and Linux. On Debian/Ubuntu, `sudo apt-get install texlive-latex-extra texlive-fonts-extra texlive-lang-portuguese` also works.

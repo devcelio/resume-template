@@ -20,19 +20,17 @@
 
 A professional, clean, and easy-to-use resume template built with LaTeX. **You don't need to be a programmer to use it!**
 
-## 🧩 How to use (No coding required)
+## 🧩 How to use
 
-If you are not familiar with GitHub or coding, the easiest way to edit your resume is using **[Prism](https://prism.openai.com/)**, an AI-powered code editor. 
-
-> 💡 **What is a LaTeX file?** 
+> 💡 **What is a LaTeX file?**
 > Many people confuse LaTeX with a complex programming language, but it is actually just a text file used to generate a **high-quality PDF**. You don't need to know how to code to use it!
 
-**Step-by-step guide:**
-1. **Copy the code**: Open and copy all the text from the English resume file: [`resumes/en/resume.tex`](resumes/en/resume.tex).
-2. **Open Prism**: Go to [prism.openai.com](https://prism.openai.com/). *You don't even need to create an account to use it and download the PDF!*
-3. **Paste and Edit**: Create a new file in Prism and paste the code. 
-4. **Use AI to help you**: You can edit the text yourself, or you can send your current CV to the chat and ask the AI (just like ChatGPT) to make the modifications for you.
-5. **Download the PDF**: Once you are happy with the result, you can generate and download your high-quality PDF directly from Prism!
+1. **Install LaTeX** (one time). We recommend [Tectonic](https://tectonic-typesetting.github.io/en-US/install.html), a small engine that downloads what it needs on its own:
+   - macOS: `brew install tectonic`
+   - Linux (Debian/Ubuntu): `sudo apt-get install texlive-latex-extra texlive-fonts-extra texlive-lang-portuguese`
+   - Windows: follow the [Tectonic install guide](https://tectonic-typesetting.github.io/en-US/install.html)
+2. **Edit the template**: [`resumes/en/resume.tex`](resumes/en/resume.tex) (or let an AI agent do it with the plugin below).
+3. **Generate the PDF**: `tectonic resume.tex`
 
 ## 🤖 Use as an AI skill / plugin
 
@@ -56,13 +54,13 @@ Then just ask: *"make my resume from this old CV"* or *"tailor my resume to this
 <details>
 <summary><strong>I don't know LaTeX. Can I still use this?</strong></summary>
 
-**Yes!** Since you will be using Prism, you don't need to understand anything about LaTeX. You can simply ask the AI in Prism to fill in your personal information and it will handle all the code structure for you. 
+**Yes!** Install the plugin and ask your AI agent to fill in your information: it handles the LaTeX for you. Editing by hand also works, since you only replace the placeholder text. 
 </details>
 
 <details>
 <summary><strong>Where can I get help with what to write?</strong></summary>
 
-You can ask Prism's built-in AI directly, or install this repo as an AI plugin (see above) and ask your agent to write or tailor your resume.
+Install this repo as an AI plugin (see above) and ask your agent to write or tailor your resume. The [resume tips](resumes/en/README.md) also help if you write it yourself.
 </details>
 
 <details>
@@ -80,9 +78,7 @@ While possible, **it is not recommended**. One of the main benefits of LaTeX is 
 <details>
 <summary><strong>How do I generate the PDFs of my resumes?</strong></summary>
 
-If you are using **Prism**, you can simply download the generated PDF directly from their interface. 
-
-With the plugin installed, just ask your agent to generate the PDF (`build-pdf` skill), or compile locally with `pdflatex`.
+Run `tectonic resume.tex` (or `pdflatex resume.tex`). With the plugin installed, just ask your agent to generate the PDF (`build-pdf` skill).
 </details>
 
 ---
@@ -93,19 +89,17 @@ With the plugin installed, just ask your agent to generate the PDF (`build-pdf` 
 
 Um modelo de currículo profissional, limpo e fácil de usar, feito em LaTeX. **Você não precisa ser um programador para usar ele!**
 
-## 🧩 Como usar (Sem precisar programar)
+## 🧩 Como usar
 
-Se você não tem familiaridade com GitHub ou código, a maneira mais fácil de usar este modelo é com o **[Prism](https://prism.openai.com/)**, um editor de código com inteligência artificial.
-
-> 💡 **O que é um arquivo em LaTeX?** 
+> 💡 **O que é um arquivo em LaTeX?**
 > Muitas pessoas confundem LaTeX com uma linguagem de programação complexa, mas na verdade é apenas um arquivo de texto usado para gerar um **PDF de alta qualidade**. Você não precisa saber programar para usar!
 
-**Passo a passo:**
-1. **Copie o código**: Abra e copie todo o texto do arquivo de currículo em português: [`resumes/pt-br/curriculo.tex`](resumes/pt-br/curriculo.tex).
-2. **Acesse o Prism**: Acesse [prism.openai.com](https://prism.openai.com/). *Você nem precisa criar conta para editar e baixar!*
-3. **Cole e Edite**: Crie um arquivo no Prism e cole o código.
-4. **Use a IA a seu favor**: Você pode alterar o texto manualmente, ou pode enviar seu currículo atual no chat e pedir direto para a IA fazer as modificações para você, como num ChatGPT.
-5. **Baixe o PDF**: Para gerar o PDF de alta qualidade, é só baixar pelo próprio Prism!
+1. **Instale o LaTeX** (uma vez só). Recomendamos o [Tectonic](https://tectonic-typesetting.github.io/en-US/install.html), um motor leve que baixa sozinho o que precisa:
+   - macOS: `brew install tectonic`
+   - Linux (Debian/Ubuntu): `sudo apt-get install texlive-latex-extra texlive-fonts-extra texlive-lang-portuguese`
+   - Windows: siga o [guia de instalação do Tectonic](https://tectonic-typesetting.github.io/en-US/install.html)
+2. **Edite o modelo**: [`resumes/pt-br/curriculo.tex`](resumes/pt-br/curriculo.tex) (ou deixe um agente de IA fazer isso com o plugin abaixo).
+3. **Gere o PDF**: `tectonic curriculo.tex`
 
 ## 🤖 Usar como skill / plugin de IA
 
@@ -129,13 +123,13 @@ Depois é só pedir: *"faça meu currículo a partir desse CV antigo"* ou *"adap
 <details>
 <summary><strong>Eu não sei LaTeX. Ainda posso usar?</strong></summary>
 
-**Sim!** Como você usará o Prism, não precisa entender nada de LaTeX. Você pode simplesmente pedir para a IA do Prism preencher suas informações pessoais e ela lidará com toda a estrutura do código para você.
+**Sim!** Instale o plugin e peça ao seu agente de IA para preencher suas informações: ele cuida do LaTeX para você. Editar à mão também funciona, já que você só substitui os textos de exemplo.
 </details>
 
 <details>
 <summary><strong>Onde consigo ajuda para escrever o conteúdo?</strong></summary>
 
-Você pode pedir diretamente para a IA integrada do Prism, ou instalar este repositório como plugin de IA (veja acima) e pedir ao seu agente para escrever ou adaptar seu currículo.
+Instale este repositório como plugin de IA (veja acima) e peça ao seu agente para escrever ou adaptar seu currículo. As [dicas de currículo](resumes/pt-br/README.md) também ajudam se você for escrever sozinho.
 </details>
 
 <details>
@@ -153,9 +147,7 @@ Embora seja possível, **não é recomendado**. Um dos principais benefícios do
 <details>
 <summary><strong>Como gero os PDFs do meu currículo?</strong></summary>
 
-Se você estiver usando o **Prism**, basta baixar o PDF gerado diretamente pela interface deles.
-
-Com o plugin instalado, basta pedir ao seu agente para gerar o PDF (skill `build-pdf`), ou compilar localmente com `pdflatex`.
+Rode `tectonic curriculo.tex` (ou `pdflatex curriculo.tex`). Com o plugin instalado, basta pedir ao seu agente para gerar o PDF (skill `build-pdf`).
 </details>
 
 ---

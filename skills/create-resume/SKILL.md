@@ -25,4 +25,4 @@ Each bullet says what changed because of the person, with a number when one exis
 
 The user's target role and market decide what to emphasize, what to cut and which keywords go in Skills. If you don't know them, or anything else important is unclear, ask before writing.
 
-Compile with the `build-pdf` skill when you're done. Without LaTeX installed, hand over the `.tex` and point to [Prism](https://prism.openai.com/) or [Overleaf](https://www.overleaf.com/) to get the PDF.
+Compile with the `build-pdf` skill when you're done.
