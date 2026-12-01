@@ -1,157 +1,154 @@
 <div align="center">
 
+# 📄 Resume Skills
+
+**Agent skills that write, tailor and compile clean, ATS-friendly LaTeX resumes.**
+Works with Claude Code, the Claude app, Codex, Gemini CLI, Cursor, Copilot and any agent that supports [Agent Skills](https://agentskills.io).
+
 ![License](https://img.shields.io/github/license/devcelio/resume-template?style=flat-square&color=blue)
+![Agent Skills](https://img.shields.io/badge/Agent-Skills-d97757?style=flat-square)
 ![LaTeX](https://img.shields.io/badge/Made%20with-LaTeX-473d3f?logo=latex&style=flat-square)
-![Maintained](https://img.shields.io/badge/Maintained-Yes-green?style=flat-square)
 
-</div>
+<a href="#english">🇺🇸 English</a> · <a href="#português">🇧🇷 Português</a>
 
-<div align="center">
-  <h3>
-    <a href="#english">🇺🇸 English</a> | <a href="#português">🇧🇷 Português</a>
-  </h3>
 </div>
 
 ---
 
 <div id="english"></div>
 
-# LaTeX Resume Template 
+## What's inside
 
-A professional, clean, and easy-to-use resume template built with LaTeX. **You don't need to be a programmer to use it!**
+| Skill | What it does | Try asking |
+|---|---|---|
+| [`create-resume`](skills/create-resume/SKILL.md) | Turns an old CV, LinkedIn export or a quick chat into a one-page resume, using only your real facts | *"Make my resume from this old CV"* |
+| [`tailor-resume`](skills/tailor-resume/SKILL.md) | Adapts your resume to a job posting and shows what matches and what's missing | *"Tailor my resume to this job: <link>"* |
+| [`build-pdf`](skills/build-pdf/SKILL.md) | Compiles the `.tex` to PDF, fixes LaTeX errors and keeps it to one page | *"Generate the PDF"* |
 
-## 🧩 How to use
+Templates come in **English** (international roles) and **Brazilian Portuguese**.
 
-> 💡 **What is a LaTeX file?**
-> Many people confuse LaTeX with a complex programming language, but it is actually just a text file used to generate a **high-quality PDF**. You don't need to know how to code to use it!
+## Installation
 
-1. **Install LaTeX** (one time). We recommend [Tectonic](https://tectonic-typesetting.github.io/en-US/install.html), a small engine that downloads what it needs on its own:
-   - macOS: `brew install tectonic`
-   - Linux (Debian/Ubuntu): `sudo apt-get install texlive-latex-extra texlive-fonts-extra texlive-lang-portuguese`
-   - Windows: follow the [Tectonic install guide](https://tectonic-typesetting.github.io/en-US/install.html)
-2. **Edit the template**: [`resumes/en/resume.tex`](resumes/en/resume.tex) (or let an AI agent do it with the plugin below).
-3. **Generate the PDF**: `tectonic resume.tex`
+### Claude Code
 
-## 🤖 Use as an AI skill / plugin
+```bash
+/plugin marketplace add devcelio/resume-template
+/plugin install resume@resume-template
+```
 
-This repo is also a plugin with three [Agent Skills](https://agentskills.io): `create-resume`, `tailor-resume` and `build-pdf`.
+### Claude app (claude.ai / desktop)
 
-- **Claude Code**: `/plugin marketplace add devcelio/resume-template`, then `/plugin install resume@resume-template`.
-- **Claude app**: zip a folder from [`skills/`](skills/) and upload it under *Settings → Capabilities → Skills*.
-- **Other agents** (Codex, Gemini CLI, Cursor, Copilot…): copy the folders in `skills/` into the agent's skills directory.
+Zip one of the folders in [`skills/`](skills/) and upload it under **Settings → Capabilities → Skills**.
 
-Then just ask: *"make my resume from this old CV"* or *"tailor my resume to this job"*.
+### Other agents
 
-## ❓ Frequently Asked Questions (FAQ)
+Copy the folders in [`skills/`](skills/) into your agent's skills directory (for example `~/.codex/skills/` or `.cursor/skills/`). Each one is a standard `SKILL.md` folder.
 
-<details>
-<summary><strong>Which version should I use?</strong></summary>
+### LaTeX (to generate the PDF)
 
-- Use the **English version** (`/resumes/en/`) for international applications (US, Europe, Remote work).
-- Use the **Portuguese version** (`/resumes/pt-br/`) for the Brazilian market.
-</details>
+The `build-pdf` skill needs a LaTeX engine. We recommend [Tectonic](https://tectonic-typesetting.github.io/en-US/install.html), which is small and downloads packages on its own:
 
-<details>
-<summary><strong>I don't know LaTeX. Can I still use this?</strong></summary>
+```bash
+brew install tectonic
+```
 
-**Yes!** Install the plugin and ask your AI agent to fill in your information: it handles the LaTeX for you. Editing by hand also works, since you only replace the placeholder text. 
-</details>
+On Linux you can also use `sudo apt-get install texlive-latex-extra texlive-fonts-extra texlive-lang-portuguese`. If none is installed, the skill offers to install it for you.
 
-<details>
-<summary><strong>Where can I get help with what to write?</strong></summary>
+## Tips for better results
 
-Install this repo as an AI plugin (see above) and ask your agent to write or tailor your resume. The [resume tips](resumes/en/README.md) also help if you write it yourself.
-</details>
+- **Give it real material.** An old CV, your LinkedIn or a few notes about each job. The skills never invent employers, dates or numbers.
+- **Say where you're aiming.** Target role, seniority and market (US, EU, Brazil) decide what gets highlighted.
+- **Bring numbers.** "Cut latency from 900ms to 250ms" beats "improved performance". If you don't have a metric, the agent will ask.
+- **Review the final text.** It's your resume. Make sure it sounds like you.
 
-<details>
-<summary><strong>Should I put a photo on my resume?</strong></summary>
+## Without AI
 
-**No.** For most tech and professional jobs (especially international ones), photos are not recommended and can sometimes lead to automatic rejection by Applicant Tracking Systems (ATS).
-</details>
+The templates work fine by hand: edit [`resumes/en/resume.tex`](resumes/en/resume.tex) or [`resumes/pt-br/curriculo.tex`](resumes/pt-br/curriculo.tex) and run `tectonic resume.tex`. The [resume tips](resumes/en/README.md) cover section order, action verbs and common mistakes.
 
-<details>
-<summary><strong>Can I convert this to Word?</strong></summary>
+## Repository structure
 
-While possible, **it is not recommended**. One of the main benefits of LaTeX is that it creates a perfectly formatted PDF that looks professional on any device. Converting to Word often messes up the design.
-</details>
+```
+.claude-plugin/        plugin.json + marketplace.json (Claude Code plugin)
+skills/
+  create-resume/       SKILL.md, templates/, references/writing-guide.md
+  tailor-resume/       SKILL.md
+  build-pdf/           SKILL.md, scripts/build.sh
+resumes/               the same templates for manual use, with writing tips
+```
 
-<details>
-<summary><strong>How do I generate the PDFs of my resumes?</strong></summary>
+## Contributing
 
-Run `tectonic resume.tex` (or `pdflatex resume.tex`). With the plugin installed, just ask your agent to generate the PDF (`build-pdf` skill).
-</details>
+Issues and PRs are welcome: new templates, new languages or improvements to the skills. If you change a template in `resumes/`, update its copy in `skills/create-resume/templates/` too.
 
 ---
 
 <div id="português"></div>
 
-# Modelo de Currículo em LaTeX
+## O que tem aqui
 
-Um modelo de currículo profissional, limpo e fácil de usar, feito em LaTeX. **Você não precisa ser um programador para usar ele!**
+| Skill | O que faz | Exemplo de pedido |
+|---|---|---|
+| [`create-resume`](skills/create-resume/SKILL.md) | Transforma um CV antigo, o seu LinkedIn ou uma conversa rápida num currículo de uma página, só com fatos reais seus | *"Faça meu currículo a partir desse CV antigo"* |
+| [`tailor-resume`](skills/tailor-resume/SKILL.md) | Adapta seu currículo a uma vaga e mostra o que você atende e o que falta | *"Adapte meu currículo para essa vaga: <link>"* |
+| [`build-pdf`](skills/build-pdf/SKILL.md) | Compila o `.tex` em PDF, corrige erros de LaTeX e mantém tudo em uma página | *"Gere o PDF"* |
 
-## 🧩 Como usar
+Os modelos existem em **inglês** (vagas internacionais) e **português** (mercado brasileiro).
 
-> 💡 **O que é um arquivo em LaTeX?**
-> Muitas pessoas confundem LaTeX com uma linguagem de programação complexa, mas na verdade é apenas um arquivo de texto usado para gerar um **PDF de alta qualidade**. Você não precisa saber programar para usar!
+## Instalação
 
-1. **Instale o LaTeX** (uma vez só). Recomendamos o [Tectonic](https://tectonic-typesetting.github.io/en-US/install.html), um motor leve que baixa sozinho o que precisa:
-   - macOS: `brew install tectonic`
-   - Linux (Debian/Ubuntu): `sudo apt-get install texlive-latex-extra texlive-fonts-extra texlive-lang-portuguese`
-   - Windows: siga o [guia de instalação do Tectonic](https://tectonic-typesetting.github.io/en-US/install.html)
-2. **Edite o modelo**: [`resumes/pt-br/curriculo.tex`](resumes/pt-br/curriculo.tex) (ou deixe um agente de IA fazer isso com o plugin abaixo).
-3. **Gere o PDF**: `tectonic curriculo.tex`
+### Claude Code
 
-## 🤖 Usar como skill / plugin de IA
+```bash
+/plugin marketplace add devcelio/resume-template
+/plugin install resume@resume-template
+```
 
-Este repositório também é um plugin com três [Agent Skills](https://agentskills.io): `create-resume`, `tailor-resume` e `build-pdf`.
+### App do Claude (claude.ai / desktop)
 
-- **Claude Code**: `/plugin marketplace add devcelio/resume-template` e depois `/plugin install resume@resume-template`.
-- **App do Claude**: compacte uma pasta de [`skills/`](skills/) em .zip e envie em *Configurações → Capacidades → Skills*.
-- **Outros agentes** (Codex, Gemini CLI, Cursor, Copilot…): copie as pastas de `skills/` para o diretório de skills do agente.
+Compacte em .zip uma das pastas de [`skills/`](skills/) e envie em **Configurações → Capacidades → Skills**.
 
-Depois é só pedir: *"faça meu currículo a partir desse CV antigo"* ou *"adapte meu currículo para essa vaga"*.
+### Outros agentes
 
-## ❓ Perguntas Frequentes (FAQ)
+Copie as pastas de [`skills/`](skills/) para o diretório de skills do seu agente (por exemplo `~/.codex/skills/` ou `.cursor/skills/`). Cada uma é uma pasta `SKILL.md` no formato padrão.
 
-<details>
-<summary><strong>Qual versão devo usar?</strong></summary>
+### LaTeX (para gerar o PDF)
 
-- Use a **versão em Inglês** (`/resumes/en/`) para vagas internacionais (EUA, Europa, Vagas Remotas).
-- Use a **versão em Português** (`/resumes/pt-br/`) para o mercado brasileiro.
-</details>
+A skill `build-pdf` precisa de um motor de LaTeX. Recomendamos o [Tectonic](https://tectonic-typesetting.github.io/en-US/install.html), que é leve e baixa sozinho os pacotes que faltam:
 
-<details>
-<summary><strong>Eu não sei LaTeX. Ainda posso usar?</strong></summary>
+```bash
+brew install tectonic
+```
 
-**Sim!** Instale o plugin e peça ao seu agente de IA para preencher suas informações: ele cuida do LaTeX para você. Editar à mão também funciona, já que você só substitui os textos de exemplo.
-</details>
+No Linux também dá para usar `sudo apt-get install texlive-latex-extra texlive-fonts-extra texlive-lang-portuguese`. Se não houver nenhum instalado, a skill oferece a instalação.
 
-<details>
-<summary><strong>Onde consigo ajuda para escrever o conteúdo?</strong></summary>
+## Dicas para um resultado melhor
 
-Instale este repositório como plugin de IA (veja acima) e peça ao seu agente para escrever ou adaptar seu currículo. As [dicas de currículo](resumes/pt-br/README.md) também ajudam se você for escrever sozinho.
-</details>
+- **Dê material real.** Um CV antigo, seu LinkedIn ou algumas anotações sobre cada emprego. As skills nunca inventam empresas, datas ou números.
+- **Diga onde você quer chegar.** Cargo, senioridade e mercado (Brasil, EUA, Europa) decidem o que vai ser destacado.
+- **Traga números.** "Reduzi a latência de 900ms para 250ms" vale mais que "melhorei a performance". Se faltar uma métrica, o agente vai perguntar.
+- **Revise o texto final.** O currículo é seu. Confira se ele soa como você.
 
-<details>
-<summary><strong>Devo colocar foto no meu currículo?</strong></summary>
+## Sem IA
 
-**Não.** Para a maioria das vagas de tecnologia e setores corporativos (especialmente internacionais), fotos não são recomendadas e podem atrapalhar a leitura por sistemas automáticos (ATS).
-</details>
+Os modelos também funcionam à mão: edite [`resumes/pt-br/curriculo.tex`](resumes/pt-br/curriculo.tex) ou [`resumes/en/resume.tex`](resumes/en/resume.tex) e rode `tectonic curriculo.tex`. As [dicas de currículo](resumes/pt-br/README.md) explicam a ordem das seções, os verbos de ação e os erros mais comuns.
 
-<details>
-<summary><strong>Posso converter para Word?</strong></summary>
+## Estrutura do repositório
 
-Embora seja possível, **não é recomendado**. Um dos principais benefícios do LaTeX é criar um PDF perfeitamente formatado que parece profissional em qualquer dispositivo. Converter para Word geralmente quebra o design.
-</details>
+```
+.claude-plugin/        plugin.json + marketplace.json (plugin do Claude Code)
+skills/
+  create-resume/       SKILL.md, templates/, references/writing-guide.md
+  tailor-resume/       SKILL.md
+  build-pdf/           SKILL.md, scripts/build.sh
+resumes/               os mesmos modelos para uso manual, com dicas de escrita
+```
 
-<details>
-<summary><strong>Como gero os PDFs do meu currículo?</strong></summary>
+## Contribuindo
 
-Rode `tectonic curriculo.tex` (ou `pdflatex curriculo.tex`). Com o plugin instalado, basta pedir ao seu agente para gerar o PDF (skill `build-pdf`).
-</details>
+Issues e PRs são bem-vindos: novos modelos, novos idiomas ou melhorias nas skills. Se alterar um modelo em `resumes/`, atualize também a cópia em `skills/create-resume/templates/`.
 
 ---
 
 ## License / Licença
 
-This project is licensed under the Apache License 2.0 - see the [LICENSE](LICENSE) file for details.
+[Apache 2.0](LICENSE.md)
