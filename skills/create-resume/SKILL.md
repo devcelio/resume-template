@@ -23,6 +23,8 @@ Each bullet says what changed because of the person, with a number when one exis
 
 **The one hard rule:** use only facts the user gave you. Never invent employers, dates, numbers or skills. If a bullet would be stronger with a metric you don't have, ask for it.
 
+In Brazilian Portuguese, write bullets in the third person or as nouns (e.g. "Desenvolveu", "Liderança de…"), never in the first person ("Alcancei", "eu").
+
 The user's target role and market decide what to emphasize, what to cut and which keywords go in Skills. If you don't know them, or anything else important is unclear, ask before writing.
 
 Compile with the `build-pdf` skill when you're done.

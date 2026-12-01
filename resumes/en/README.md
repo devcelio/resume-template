@@ -22,7 +22,7 @@ Want AI help? Install this repo as a plugin (see the main README) and ask your a
 
 # Resume Tips
 
-This tips was extracted from [Harvard Website](https://careerservices.fas.harvard.edu/resources/create-a-strong-resume/). Feel free to check the website and read the article.
+These tips were extracted from [Harvard Website](https://careerservices.fas.harvard.edu/resources/create-a-strong-resume/). Feel free to check the website and read the article.
 
 ## Resume Language Should Be:
 - Specific rather than general
