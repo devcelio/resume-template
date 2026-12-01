@@ -1,6 +1,6 @@
 {
   "name": "resume-template",
-  "owner": { "name": "Celio B Junior", "url": "https://github.com/celiobjunior" },
+  "owner": { "name": "Celio B Junior", "url": "https://github.com/devcelio" },
   "plugins": [
     {
       "name": "resume",

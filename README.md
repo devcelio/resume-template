@@ -1,6 +1,6 @@
 <div align="center">
 
-![License](https://img.shields.io/github/license/celiobjunior/resume-template?style=flat-square&color=blue)
+![License](https://img.shields.io/github/license/devcelio/resume-template?style=flat-square&color=blue)
 ![LaTeX](https://img.shields.io/badge/Made%20with-LaTeX-473d3f?logo=latex&style=flat-square)
 ![Maintained](https://img.shields.io/badge/Maintained-Yes-green?style=flat-square)
 
@@ -38,7 +38,7 @@ If you are not familiar with GitHub or coding, the easiest way to edit your resu
 
 This repo is also a plugin with three [Agent Skills](https://agentskills.io): `create-resume`, `tailor-resume` and `build-pdf`.
 
-- **Claude Code**: `/plugin marketplace add celiobjunior/resume-template`, then `/plugin install resume@resume-template`.
+- **Claude Code**: `/plugin marketplace add devcelio/resume-template`, then `/plugin install resume@resume-template`.
 - **Claude app**: zip a folder from [`skills/`](skills/) and upload it under *Settings → Capabilities → Skills*.
 - **Other agents** (Codex, Gemini CLI, Cursor, Copilot…): copy the folders in `skills/` into the agent's skills directory.
 
@@ -111,7 +111,7 @@ Se você não tem familiaridade com GitHub ou código, a maneira mais fácil de 
 
 Este repositório também é um plugin com três [Agent Skills](https://agentskills.io): `create-resume`, `tailor-resume` e `build-pdf`.
 
-- **Claude Code**: `/plugin marketplace add celiobjunior/resume-template` e depois `/plugin install resume@resume-template`.
+- **Claude Code**: `/plugin marketplace add devcelio/resume-template` e depois `/plugin install resume@resume-template`.
 - **App do Claude**: compacte uma pasta de [`skills/`](skills/) em .zip e envie em *Configurações → Capacidades → Skills*.
 - **Outros agentes** (Codex, Gemini CLI, Cursor, Copilot…): copie as pastas de `skills/` para o diretório de skills do agente.
 

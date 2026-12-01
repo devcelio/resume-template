@@ -27,7 +27,19 @@ pages=""
 if command -v pdfinfo >/dev/null 2>&1; then
   pages="$(pdfinfo "$pdf" | awk '/^Pages:/{print $2}')"
 else
-  pages="$(grep -c '/Type */Page[^s]' "$pdf" 2>/dev/null || true)"
+  # Fallback without poppler: inflate PDF streams and count page objects.
+  pages="$(python3 - "$pdf" <<'PY' 2>/dev/null || true
+import re, sys, zlib
+data = open(sys.argv[1], "rb").read()
+chunks = [data]
+for m in re.finditer(rb"stream\r?\n(.*?)endstream", data, re.S):
+    try:
+        chunks.append(zlib.decompress(m.group(1)))
+    except zlib.error:
+        pass
+print(sum(len(re.findall(rb"/Type\s*/Page(?![a-zA-Z])", c)) for c in chunks))
+PY
+)"
 fi
 echo "PDF: $pdf"
 echo "Pages: ${pages:-unknown}"
