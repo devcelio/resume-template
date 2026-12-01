@@ -3,7 +3,7 @@
 # 📄 Resume Skills
 
 **Agent skills that write, tailor and compile clean, ATS-friendly LaTeX resumes.**
-Works with Claude Code, the Claude app, Codex, Gemini CLI, Cursor, Copilot and any agent that supports [Agent Skills](https://agentskills.io).
+Works with Claude Code, Codex, GitHub Copilot, Gemini CLI, Grok, Cursor and any agent that supports [Agent Skills](https://agentskills.io).
 
 ![License](https://img.shields.io/github/license/devcelio/resume-template?style=flat-square&color=blue)
 ![Agent Skills](https://img.shields.io/badge/Agent-Skills-d97757?style=flat-square)
@@ -36,13 +36,34 @@ Templates come in **English** (international roles) and **Brazilian Portuguese**
 /plugin install resume@resume-template
 ```
 
-### Claude app (claude.ai / desktop)
+### OpenAI Codex
 
-Zip one of the folders in [`skills/`](skills/) and upload it under **Settings → Capabilities → Skills**.
+```bash
+codex plugin marketplace add devcelio/resume-template
+```
 
-### Other agents
+Then install **Resume Skills** from the Plugins directory.
 
-Copy the folders in [`skills/`](skills/) into your agent's skills directory (for example `~/.codex/skills/` or `.cursor/skills/`). Each one is a standard `SKILL.md` folder.
+### GitHub Copilot CLI
+
+```bash
+copilot plugin marketplace add devcelio/resume-template
+copilot plugin install resume@resume-template
+```
+
+### Gemini CLI
+
+```bash
+gemini extensions install https://github.com/devcelio/resume-template
+```
+
+### Grok Build, Cursor and other agents
+
+Copy the folders in [`skills/`](skills/) into your agent's skills directory (for example `~/.grok/skills/`, `.cursor/skills/` or `~/.agents/skills/`). Each one is a standard `SKILL.md` folder.
+
+### Claude app, Grok and other chat apps
+
+Zip one of the folders in [`skills/`](skills/) and upload it in the app's skills settings (in Claude: **Settings → Capabilities → Skills**).
 
 ### LaTeX (to generate the PDF)
 
@@ -68,7 +89,10 @@ The templates work fine by hand: edit [`resumes/en/resume.tex`](resumes/en/resum
 ## Repository structure
 
 ```
-.claude-plugin/        plugin.json + marketplace.json (Claude Code plugin)
+.claude-plugin/        Claude Code plugin + marketplace
+.agents/plugins/       Codex marketplace
+plugin.json            Agent Plugins manifest (Codex, Copilot, Cursor)
+gemini-extension.json  Gemini CLI extension
 skills/
   create-resume/       SKILL.md, templates/, references/writing-guide.md
   tailor-resume/       SKILL.md
@@ -103,13 +127,34 @@ Os modelos existem em **inglês** (vagas internacionais) e **português** (merca
 /plugin install resume@resume-template
 ```
 
-### App do Claude (claude.ai / desktop)
+### OpenAI Codex
 
-Compacte em .zip uma das pastas de [`skills/`](skills/) e envie em **Configurações → Capacidades → Skills**.
+```bash
+codex plugin marketplace add devcelio/resume-template
+```
 
-### Outros agentes
+Depois instale **Resume Skills** pelo diretório de Plugins.
 
-Copie as pastas de [`skills/`](skills/) para o diretório de skills do seu agente (por exemplo `~/.codex/skills/` ou `.cursor/skills/`). Cada uma é uma pasta `SKILL.md` no formato padrão.
+### GitHub Copilot CLI
+
+```bash
+copilot plugin marketplace add devcelio/resume-template
+copilot plugin install resume@resume-template
+```
+
+### Gemini CLI
+
+```bash
+gemini extensions install https://github.com/devcelio/resume-template
+```
+
+### Grok Build, Cursor e outros agentes
+
+Copie as pastas de [`skills/`](skills/) para o diretório de skills do seu agente (por exemplo `~/.grok/skills/`, `.cursor/skills/` ou `~/.agents/skills/`). Cada uma é uma pasta `SKILL.md` no formato padrão.
+
+### App do Claude, Grok e outros apps de chat
+
+Compacte em .zip uma das pastas de [`skills/`](skills/) e envie nas configurações de skills do app (no Claude: **Configurações → Capacidades → Skills**).
 
 ### LaTeX (para gerar o PDF)
 
@@ -135,7 +180,10 @@ Os modelos também funcionam à mão: edite [`resumes/pt-br/curriculo.tex`](resu
 ## Estrutura do repositório
 
 ```
-.claude-plugin/        plugin.json + marketplace.json (plugin do Claude Code)
+.claude-plugin/        plugin + marketplace do Claude Code
+.agents/plugins/       marketplace do Codex
+plugin.json            manifesto Agent Plugins (Codex, Copilot, Cursor)
+gemini-extension.json  extensão do Gemini CLI
 skills/
   create-resume/       SKILL.md, templates/, references/writing-guide.md
   tailor-resume/       SKILL.md
