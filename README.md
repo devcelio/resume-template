@@ -1,145 +1,202 @@
 <div align="center">
 
-![License](https://img.shields.io/github/license/celiobjunior/resume-template?style=flat-square&color=blue)
+# 📄 Resume Skills
+
+**Agent skills that write, tailor and compile clean, ATS-friendly LaTeX resumes.**
+Works with Claude Code, Codex, GitHub Copilot, Gemini CLI, Grok, Cursor and any agent that supports [Agent Skills](https://agentskills.io).
+
+![License](https://img.shields.io/github/license/devcelio/resume-template?style=flat-square&color=blue)
+![Agent Skills](https://img.shields.io/badge/Agent-Skills-d97757?style=flat-square)
 ![LaTeX](https://img.shields.io/badge/Made%20with-LaTeX-473d3f?logo=latex&style=flat-square)
-![Maintained](https://img.shields.io/badge/Maintained-Yes-green?style=flat-square)
 
-</div>
+<a href="#english">🇺🇸 English</a> · <a href="#português">🇧🇷 Português</a>
 
-<div align="center">
-  <h3>
-    <a href="#english">🇺🇸 English</a> | <a href="#português">🇧🇷 Português</a>
-  </h3>
 </div>
 
 ---
 
 <div id="english"></div>
 
-# LaTeX Resume Template 
+## What's inside
 
-A professional, clean, and easy-to-use resume template built with LaTeX. **You don't need to be a programmer to use it!**
+| Skill | What it does | Try asking |
+|---|---|---|
+| [`create-resume`](skills/create-resume/SKILL.md) | Turns an old CV, LinkedIn export or a quick chat into a one-page resume, using only your real facts | *"Make my resume from this old CV"* |
+| [`tailor-resume`](skills/tailor-resume/SKILL.md) | Adapts your resume to a job posting and shows what matches and what's missing | *"Tailor my resume to this job: <link>"* |
+| [`build-pdf`](skills/build-pdf/SKILL.md) | Compiles the `.tex` to PDF, fixes LaTeX errors and keeps it to one page | *"Generate the PDF"* |
 
-## 🧩 How to use (No coding required)
+Templates come in **English** (international roles) and **Brazilian Portuguese**.
 
-If you are not familiar with GitHub or coding, the easiest way to edit your resume is using **[Prism](https://prism.openai.com/)**, an AI-powered code editor. 
+## Installation
 
-> 💡 **What is a LaTeX file?** 
-> Many people confuse LaTeX with a complex programming language, but it is actually just a text file used to generate a **high-quality PDF**. You don't need to know how to code to use it!
+### Claude Code
 
-**Step-by-step guide:**
-1. **Copy the code**: Open and copy all the text from the English resume file: [`resumes/en/resume.tex`](resumes/en/resume.tex).
-2. **Open Prism**: Go to [prism.openai.com](https://prism.openai.com/). *You don't even need to create an account to use it and download the PDF!*
-3. **Paste and Edit**: Create a new file in Prism and paste the code. 
-4. **Use AI to help you**: You can edit the text yourself, or you can send your current CV to the chat and ask the AI (just like ChatGPT) to make the modifications for you.
-5. **Download the PDF**: Once you are happy with the result, you can generate and download your high-quality PDF directly from Prism!
+```bash
+/plugin marketplace add devcelio/resume-template
+/plugin install resume@resume-template
+```
 
-## ❓ Frequently Asked Questions (FAQ)
+### OpenAI Codex
 
-<details>
-<summary><strong>Which version should I use?</strong></summary>
+```bash
+codex plugin marketplace add devcelio/resume-template
+```
 
-- Use the **English version** (`/resumes/en/`) for international applications (US, Europe, Remote work).
-- Use the **Portuguese version** (`/resumes/pt-br/`) for the Brazilian market.
-</details>
+Then install **Resume Skills** from the Plugins directory.
 
-<details>
-<summary><strong>I don't know LaTeX. Can I still use this?</strong></summary>
+### GitHub Copilot CLI
 
-**Yes!** Since you will be using Prism, you don't need to understand anything about LaTeX. You can simply ask the AI in Prism to fill in your personal information and it will handle all the code structure for you. 
-</details>
+```bash
+copilot plugin marketplace add devcelio/resume-template
+copilot plugin install resume@resume-template
+```
 
-<details>
-<summary><strong>Where can I get help with what to write?</strong></summary>
+### Gemini CLI
 
-You can ask Prism's built-in AI directly! We have also included a `/prompts/` folder in this repository with some prompts that can help you write better bullet points for your experience using any AI.
-</details>
+```bash
+gemini extensions install https://github.com/devcelio/resume-template
+```
 
-<details>
-<summary><strong>Should I put a photo on my resume?</strong></summary>
+### Grok Build, Cursor and other agents
 
-**No.** For most tech and professional jobs (especially international ones), photos are not recommended and can sometimes lead to automatic rejection by Applicant Tracking Systems (ATS).
-</details>
+Copy the folders in [`skills/`](skills/) into your agent's skills directory (for example `~/.grok/skills/`, `.cursor/skills/` or `~/.agents/skills/`). Each one is a standard `SKILL.md` folder.
 
-<details>
-<summary><strong>Can I convert this to Word?</strong></summary>
+### Claude app, Grok and other chat apps
 
-While possible, **it is not recommended**. One of the main benefits of LaTeX is that it creates a perfectly formatted PDF that looks professional on any device. Converting to Word often messes up the design.
-</details>
+Zip one of the folders in [`skills/`](skills/) and upload it in the app's skills settings (in Claude: **Settings → Capabilities → Skills**).
 
-<details>
-<summary><strong>How do I generate the PDFs of my resumes?</strong></summary>
+### LaTeX (to generate the PDF)
 
-If you are using **Prism**, you can simply download the generated PDF directly from their interface. 
+The `build-pdf` skill needs a LaTeX engine. We recommend [Tectonic](https://tectonic-typesetting.github.io/en-US/install.html), which is small and downloads packages on its own:
 
-Alternatively, if you are familiar with GitHub, each push (upload of code) to the repository will automatically generate new PDFs via a workflow. You can download them from the "Actions" tab in GitHub.
-</details>
+```bash
+brew install tectonic
+```
+
+On Linux you can also use `sudo apt-get install texlive-latex-extra texlive-fonts-extra texlive-lang-portuguese`. If none is installed, the skill offers to install it for you.
+
+## Tips for better results
+
+- **Give it real material.** An old CV, your LinkedIn or a few notes about each job. The skills never invent employers, dates or numbers.
+- **Say where you're aiming.** Target role, seniority and market (US, EU, Brazil) decide what gets highlighted.
+- **Bring numbers.** "Cut latency from 900ms to 250ms" beats "improved performance". If you don't have a metric, the agent will ask.
+- **Review the final text.** It's your resume. Make sure it sounds like you.
+
+## Without AI
+
+The templates work fine by hand: edit [`resumes/en/resume.tex`](resumes/en/resume.tex) or [`resumes/pt-br/curriculo.tex`](resumes/pt-br/curriculo.tex) and run `tectonic resume.tex`. The [resume tips](resumes/en/README.md) cover section order, action verbs and common mistakes.
+
+## Repository structure
+
+```
+.claude-plugin/        Claude Code plugin + marketplace
+.agents/plugins/       Codex marketplace
+plugin.json            Agent Plugins manifest (Codex, Copilot, Cursor)
+gemini-extension.json  Gemini CLI extension
+skills/
+  create-resume/       SKILL.md, templates/, references/writing-guide.md
+  tailor-resume/       SKILL.md
+  build-pdf/           SKILL.md, scripts/build.sh
+resumes/               the same templates for manual use, with writing tips
+```
+
+## Contributing
+
+Issues and PRs are welcome: new templates, new languages or improvements to the skills. If you change a template in `resumes/`, update its copy in `skills/create-resume/templates/` too.
 
 ---
 
 <div id="português"></div>
 
-# Modelo de Currículo em LaTeX
+## O que tem aqui
 
-Um modelo de currículo profissional, limpo e fácil de usar, feito em LaTeX. **Você não precisa ser um programador para usar ele!**
+| Skill | O que faz | Exemplo de pedido |
+|---|---|---|
+| [`create-resume`](skills/create-resume/SKILL.md) | Transforma um CV antigo, o seu LinkedIn ou uma conversa rápida num currículo de uma página, só com fatos reais seus | *"Faça meu currículo a partir desse CV antigo"* |
+| [`tailor-resume`](skills/tailor-resume/SKILL.md) | Adapta seu currículo a uma vaga e mostra o que você atende e o que falta | *"Adapte meu currículo para essa vaga: <link>"* |
+| [`build-pdf`](skills/build-pdf/SKILL.md) | Compila o `.tex` em PDF, corrige erros de LaTeX e mantém tudo em uma página | *"Gere o PDF"* |
 
-## 🧩 Como usar (Sem precisar programar)
+Os modelos existem em **inglês** (vagas internacionais) e **português** (mercado brasileiro).
 
-Se você não tem familiaridade com GitHub ou código, a maneira mais fácil de usar este modelo é com o **[Prism](https://prism.openai.com/)**, um editor de código com inteligência artificial.
+## Instalação
 
-> 💡 **O que é um arquivo em LaTeX?** 
-> Muitas pessoas confundem LaTeX com uma linguagem de programação complexa, mas na verdade é apenas um arquivo de texto usado para gerar um **PDF de alta qualidade**. Você não precisa saber programar para usar!
+### Claude Code
 
-**Passo a passo:**
-1. **Copie o código**: Abra e copie todo o texto do arquivo de currículo em português: [`resumes/pt-br/curriculo.tex`](resumes/pt-br/curriculo.tex).
-2. **Acesse o Prism**: Acesse [prism.openai.com](https://prism.openai.com/). *Você nem precisa criar conta para editar e baixar!*
-3. **Cole e Edite**: Crie um arquivo no Prism e cole o código.
-4. **Use a IA a seu favor**: Você pode alterar o texto manualmente, ou pode enviar seu currículo atual no chat e pedir direto para a IA fazer as modificações para você, como num ChatGPT.
-5. **Baixe o PDF**: Para gerar o PDF de alta qualidade, é só baixar pelo próprio Prism!
+```bash
+/plugin marketplace add devcelio/resume-template
+/plugin install resume@resume-template
+```
 
-## ❓ Perguntas Frequentes (FAQ)
+### OpenAI Codex
 
-<details>
-<summary><strong>Qual versão devo usar?</strong></summary>
+```bash
+codex plugin marketplace add devcelio/resume-template
+```
 
-- Use a **versão em Inglês** (`/resumes/en/`) para vagas internacionais (EUA, Europa, Vagas Remotas).
-- Use a **versão em Português** (`/resumes/pt-br/`) para o mercado brasileiro.
-</details>
+Depois instale **Resume Skills** pelo diretório de Plugins.
 
-<details>
-<summary><strong>Eu não sei LaTeX. Ainda posso usar?</strong></summary>
+### GitHub Copilot CLI
 
-**Sim!** Como você usará o Prism, não precisa entender nada de LaTeX. Você pode simplesmente pedir para a IA do Prism preencher suas informações pessoais e ela lidará com toda a estrutura do código para você.
-</details>
+```bash
+copilot plugin marketplace add devcelio/resume-template
+copilot plugin install resume@resume-template
+```
 
-<details>
-<summary><strong>Onde consigo ajuda para escrever o conteúdo?</strong></summary>
+### Gemini CLI
 
-Você pode pedir diretamente para a IA integrada do Prism! Nós também incluímos uma pasta `/prompts/` neste repositório com alguns prompts que podem te ajudar a escrever melhores descrições usando qualquer IA.
-</details>
+```bash
+gemini extensions install https://github.com/devcelio/resume-template
+```
 
-<details>
-<summary><strong>Devo colocar foto no meu currículo?</strong></summary>
+### Grok Build, Cursor e outros agentes
 
-**Não.** Para a maioria das vagas de tecnologia e setores corporativos (especialmente internacionais), fotos não são recomendadas e podem atrapalhar a leitura por sistemas automáticos (ATS).
-</details>
+Copie as pastas de [`skills/`](skills/) para o diretório de skills do seu agente (por exemplo `~/.grok/skills/`, `.cursor/skills/` ou `~/.agents/skills/`). Cada uma é uma pasta `SKILL.md` no formato padrão.
 
-<details>
-<summary><strong>Posso converter para Word?</strong></summary>
+### App do Claude, Grok e outros apps de chat
 
-Embora seja possível, **não é recomendado**. Um dos principais benefícios do LaTeX é criar um PDF perfeitamente formatado que parece profissional em qualquer dispositivo. Converter para Word geralmente quebra o design.
-</details>
+Compacte em .zip uma das pastas de [`skills/`](skills/) e envie nas configurações de skills do app (no Claude: **Configurações → Capacidades → Skills**).
 
-<details>
-<summary><strong>Como gero os PDFs do meu currículo?</strong></summary>
+### LaTeX (para gerar o PDF)
 
-Se você estiver usando o **Prism**, basta baixar o PDF gerado diretamente pela interface deles.
+A skill `build-pdf` precisa de um motor de LaTeX. Recomendamos o [Tectonic](https://tectonic-typesetting.github.io/en-US/install.html), que é leve e baixa sozinho os pacotes que faltam:
 
-Alternativamente, se você tem familiaridade com o GitHub, para cada push (envio de código) no repositório, um fluxo de trabalho (workflow) gerará automaticamente novos PDFs. Você pode baixá-los na aba "Actions" (Ações).
-</details>
+```bash
+brew install tectonic
+```
+
+No Linux também dá para usar `sudo apt-get install texlive-latex-extra texlive-fonts-extra texlive-lang-portuguese`. Se não houver nenhum instalado, a skill oferece a instalação.
+
+## Dicas para um resultado melhor
+
+- **Dê material real.** Um CV antigo, seu LinkedIn ou algumas anotações sobre cada emprego. As skills nunca inventam empresas, datas ou números.
+- **Diga onde você quer chegar.** Cargo, senioridade e mercado (Brasil, EUA, Europa) decidem o que vai ser destacado.
+- **Traga números.** "Reduzi a latência de 900ms para 250ms" vale mais que "melhorei a performance". Se faltar uma métrica, o agente vai perguntar.
+- **Revise o texto final.** O currículo é seu. Confira se ele soa como você.
+
+## Sem IA
+
+Os modelos também funcionam à mão: edite [`resumes/pt-br/curriculo.tex`](resumes/pt-br/curriculo.tex) ou [`resumes/en/resume.tex`](resumes/en/resume.tex) e rode `tectonic curriculo.tex`. As [dicas de currículo](resumes/pt-br/README.md) explicam a ordem das seções, os verbos de ação e os erros mais comuns.
+
+## Estrutura do repositório
+
+```
+.claude-plugin/        plugin + marketplace do Claude Code
+.agents/plugins/       marketplace do Codex
+plugin.json            manifesto Agent Plugins (Codex, Copilot, Cursor)
+gemini-extension.json  extensão do Gemini CLI
+skills/
+  create-resume/       SKILL.md, templates/, references/writing-guide.md
+  tailor-resume/       SKILL.md
+  build-pdf/           SKILL.md, scripts/build.sh
+resumes/               os mesmos modelos para uso manual, com dicas de escrita
+```
+
+## Contribuindo
+
+Issues e PRs são bem-vindos: novos modelos, novos idiomas ou melhorias nas skills. Se alterar um modelo em `resumes/`, atualize também a cópia em `skills/create-resume/templates/`.
 
 ---
 
 ## License / Licença
 
-This project is licensed under the Apache License 2.0 - see the [LICENSE](LICENSE) file for details.
+[Apache 2.0](LICENSE.md)

@@ -1,0 +1,10 @@
+{
+  "name": "resume",
+  "version": "1.0.0",
+  "description": "Create, tailor and compile clean ATS-friendly LaTeX resumes (English and Brazilian Portuguese).",
+  "author": { "name": "Celio B Junior", "url": "https://github.com/devcelio" },
+  "homepage": "https://github.com/devcelio/resume-template",
+  "repository": "https://github.com/devcelio/resume-template",
+  "license": "Apache-2.0",
+  "keywords": ["resume", "cv", "curriculo", "latex", "ats", "career"]
+}

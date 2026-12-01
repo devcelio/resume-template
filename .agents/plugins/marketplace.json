@@ -1,0 +1,12 @@
+{
+  "name": "resume-template",
+  "interface": { "displayName": "Resume Skills" },
+  "plugins": [
+    {
+      "name": "resume",
+      "source": { "source": "local", "path": "./" },
+      "policy": { "installation": "AVAILABLE", "authentication": "ON_INSTALL" },
+      "category": "Productivity"
+    }
+  ]
+}

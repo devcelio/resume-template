@@ -1,0 +1,11 @@
+{
+  "name": "resume-template",
+  "owner": { "name": "Celio B Junior", "url": "https://github.com/devcelio" },
+  "plugins": [
+    {
+      "name": "resume",
+      "source": "./",
+      "description": "Create, tailor and compile clean ATS-friendly LaTeX resumes (English and Brazilian Portuguese)."
+    }
+  ]
+}

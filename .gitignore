@@ -1,11 +1,39 @@
-# Folder view configuration files
+# --- LaTeX build output ---
+*.pdf
+*.aux
+*.log
+*.out
+*.toc
+*.bbl
+*.blg
+*.bcf
+*.run.xml
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.synctex(busy)
+*.xdv
+_minted*/
+.tectonic/
+
+# Users' own resumes generated with the skills (keep personal data out of git)
+resume-*.tex
+curriculo-*.tex
+!skills/create-resume/templates/*.tex
+
+# --- Editors ---
+.vscode/
+.idea/
+*.swp
+*~
+
+# --- Claude Code local settings ---
+.claude/settings.local.json
+
+# --- OS files ---
 .DS_Store
 Desktop.ini
-
-# Thumbnail cache files
 ._*
 Thumbs.db
-
-# Files that might appear on external disks
 .Spotlight-V100
 .Trashes

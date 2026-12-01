@@ -1,14 +1,6 @@
 # Modelo de Currículo em Português
 
-Se você precisa de ajuda para criar frases impactantes para seu currículo, utilize o prompt disponível na pasta "prompts" e insira-o em um LLM (modelo de linguagem) para pedir sugestões. Recomendo fortemente que você tente primeiro escrever suas próprias ideias e, depois, peça ao agente sugestões de melhoria. Pedir para o agente criar todo o currículo do zero pode resultar em um texto genérico, facilmente identificado por recrutadores.
-
-Você pode fornecer ao agente algo como:
-
-> "Meu objetivo principal é encontrar vagas [internacionais, nacionais]. Tenho preferência por empresas [do Brasil, dos EUA, da Europa etc.], mas estou aberto(a) a oportunidades em [Brasil, EUA, Europa etc.].  
-> Atualmente, (trabalho como [sua função]) OU (sou estudante de [seu curso]), e busco vagas de [nível, ex: júnior, pleno, sênior] para [cargo desejado].  
-> Vamos revisar cada tópico do meu currículo para corrigir erros gramaticais e encontrar formas melhores de expressar o que escrevi. Quero que você foque no mercado profissional [brasileiro, internacional] e seja cuidadoso com a terminologia utilizada."
-
-Consulte também o arquivo [`../../prompts/prompt_pt-br.md`](../../prompts/prompt_pt-br.md) para um prompt detalhado e orientações específicas.
+Quer ajuda de IA? Instale este repositório como plugin (veja o README principal) e peça ao seu agente para escrever ou adaptar seu currículo. Escreva suas próprias ideias primeiro e deixe a IA lapidar: um currículo gerado do zero costuma soar genérico, e recrutadores percebem.
 
 ## Seções do Modelo
 
@@ -44,6 +36,59 @@ Estas dicas foram adaptadas do artigo da [Harvard](https://careerservices.fas.ha
 - Claro e objetivo, evitando floreios
 - Baseado em fatos (quantifique e qualifique)
 - Escrito para pessoas e sistemas que fazem leitura rápida
+
+## Os cinco erros mais comuns:
+
+- Erros de ortografia e gramática
+- Falta de e-mail e telefone
+- Linguagem passiva em vez de verbos de ação
+- Currículo desorganizado, longo ou difícil de ler rapidamente
+- Não mostrar resultados
+
+## Não faça:
+
+- Usar pronomes pessoais (como "eu" ou "nós")
+- Abreviar palavras
+- Escrever em estilo narrativo
+- Usar gírias ou expressões coloquiais
+- Incluir foto
+- Incluir idade ou gênero
+- Listar referências
+- Começar cada linha com uma data
+
+## Faça:
+
+- Seja consistente no formato e no conteúdo
+- Facilite a leitura, equilibrando os espaços em branco
+- Use espaçamento, sublinhado, itálico, negrito e maiúsculas de forma consistente para dar ênfase
+- Ordene as seções (como Experiência) por ordem de importância
+- Dentro de cada seção, liste as informações em ordem cronológica inversa (mais recente primeiro)
+- Evite lacunas de informação, como um período sem nenhuma atividade
+- Confira se a formatação se mantém corretamente ao converter para .pdf
+
+## Verbos de ação para o seu currículo
+
+No currículo, conjugue os verbos no passado para experiências anteriores (ex.: "Liderou", "Desenvolveu") ou use substantivos ("Liderança de…", "Desenvolvimento de…"), sempre sem pronomes.
+
+| Categoria | Verbos de ação |
+|-----------|----------------|
+| **Liderança** | Realizar, Alcançar, Administrar, Analisar, Designar, Atingir, Presidir, Consolidar, Contratar, Coordenar, Delegar, Desenvolver, Dirigir, Conquistar, Avaliar, Executar, Conduzir, Chefiar, Impactar, Melhorar, Aumentar, Liderar, Dominar, Orquestrar, Organizar, Supervisionar, Planejar, Prever, Priorizar, Produzir, Comprovar, Recomendar, Regular, Reorganizar, Revisar, Agendar, Encabeçar, Fortalecer, Superar |
+| **Comunicação** | Abordar, Arbitrar, Articular, Redigir, Colaborar, Convencer, Corresponder-se, Apresentar, Documentar, Editar, Energizar, Engajar, Formular, Influenciar, Interpretar, Palestrar, Intermediar, Mediar, Moderar, Negociar, Persuadir, Promover, Divulgar, Conciliar, Recrutar, Relatar, Reescrever, Sugerir, Sintetizar, Traduzir |
+| **Pesquisa** | Esclarecer, Coletar, Concluir, Conduzir, Construir, Criticar, Derivar, Determinar, Diagnosticar, Descobrir, Avaliar, Examinar, Extrair, Identificar, Inspecionar, Interpretar, Entrevistar, Investigar, Modelar, Organizar, Resolver, Revisar, Resumir, Levantar, Sistematizar, Testar |
+| **Técnica** | Montar, Construir, Calcular, Computar, Projetar, Conceber, Arquitetar, Fabricar, Instalar, Manter, Operar, Otimizar, Reformular, Programar, Remodelar, Reparar, Solucionar, Padronizar, Simplificar, Atualizar |
+| **Ensino** | Adaptar, Orientar, Esclarecer, Treinar, Comunicar, Coordenar, Desmistificar, Desenvolver, Capacitar, Incentivar, Avaliar, Explicar, Facilitar, Guiar, Informar, Instruir, Persuadir, Definir metas, Estimular, Estudar, Ensinar |
+| **Quantitativa** | Administrar, Alocar, Analisar, Avaliar, Auditar, Equilibrar, Orçar, Calcular, Computar, Desenvolver, Projetar, Gerenciar, Comercializar, Maximizar, Minimizar, Planejar, Pesquisar |
+| **Criativa** | Atuar, Compor, Conceber, Conceituar, Criar, Personalizar, Projetar, Desenvolver, Dirigir, Estabelecer, Moldar, Fundar, Ilustrar, Iniciar, Instituir, Integrar, Introduzir, Inventar, Originar, Apresentar, Planejar, Publicar, Redesenhar, Revisar, Revitalizar, Visualizar |
+| **Apoio** | Avaliar, Auxiliar, Esclarecer, Orientar, Aconselhar, Demonstrar, Diagnosticar, Educar, Aprimorar, Agilizar, Facilitar, Familiarizar, Guiar, Motivar, Participar, Propor, Fornecer, Encaminhar, Reabilitar, Representar, Servir, Apoiar |
+| **Organização** | Aprovar, Acelerar, Acrescentar, Organizar, Ampliar, Catalogar, Centralizar, Alterar, Classificar, Coletar, Compilar, Concluir, Controlar, Definir, Despachar, Executar, Expandir, Obter, Reunir, Gerar, Implementar, Inspecionar, Lançar, Monitorar, Operar, Preparar, Processar, Adquirir, Registrar, Reduzir, Reforçar, Recuperar, Triar, Selecionar, Simplificar, Vender, Especificar, Direcionar, Estruturar, Sistematizar, Tabular, Unificar, Atualizar, Utilizar, Validar, Verificar |
+
+## Procurando inspiração?
+
+Você também encontra bons exemplos de currículo em:
+
+- [MIT: exemplos de currículos e cartas de apresentação](https://capd.mit.edu/resources/sample-resumes/)
+- [Harvard: crie seu currículo/CV ou carta de apresentação](https://careerservices.fas.harvard.edu/channels/create-a-resume-cv-or-cover-letter/#uc_resource_tiles-4)
+- [Harvard College: modelo de currículo em parágrafos](https://careerservices.fas.harvard.edu/resources/harvard-college-paragraph-resume-template/)
 
 ---
 
