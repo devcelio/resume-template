@@ -3,7 +3,7 @@
 # 📄 LaTeX Resume Builder
 
 **Agent skills that write, tailor and compile clean, ATS-friendly LaTeX resumes.**
-Works with Claude Code, Codex, GitHub Copilot, Gemini CLI, Grok, Cursor and any agent that supports [Agent Skills](https://agentskills.io).
+Works with Claude Code, Codex, GitHub Copilot, Antigravity, Grok, Cursor and any agent that supports [Agent Skills](https://agentskills.io).
 
 ![License](https://img.shields.io/github/license/devcelio/resume-template?style=flat-square&color=blue)
 ![Agent Skills](https://img.shields.io/badge/Agent-Skills-d97757?style=flat-square)
@@ -47,11 +47,13 @@ copilot plugin marketplace add devcelio/resume-template
 copilot plugin install latex-resume@resume-template
 ```
 
-### Gemini CLI
+### Antigravity CLI (`agy`)
 
 ```bash
-gemini extensions install https://github.com/devcelio/resume-template
+agy plugin install https://github.com/devcelio/resume-template
 ```
+
+*(Using Gemini CLI with an enterprise or API account? Run `gemini extensions install https://github.com/devcelio/resume-template`.)*
 
 ### Grok Build, Cursor and other agents
 
@@ -95,8 +97,8 @@ The templates work fine by hand: edit [`resumes/en/resume.tex`](resumes/en/resum
 ```
 .claude-plugin/        Claude Code plugin + marketplace
 .agents/plugins/       Codex marketplace
-plugin.json            Agent Plugins manifest (Codex, Copilot, Cursor)
-gemini-extension.json  Gemini CLI extension
+plugin.json            Agent Plugins manifest (Antigravity, Codex, Copilot, Cursor)
+gemini-extension.json  Gemini CLI extension (legacy / enterprise)
 skills/
   create-resume/       SKILL.md, templates/, references/writing-guide.md
   tailor-resume/       SKILL.md
