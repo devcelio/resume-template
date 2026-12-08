@@ -1,13 +1,13 @@
 ---
 name: create-resume
-description: Write or improve a one-page LaTeX resume/CV in English or Brazilian Portuguese, from an old CV, LinkedIn, notes or a conversation. Use when the user asks to make, rewrite or improve a resume or CV ("fazer/melhorar meu currículo").
+description: Write or improve a one-page LaTeX resume/CV in any language, from an old CV, LinkedIn, notes or a conversation. Use when the user asks to make, rewrite or improve a resume or CV ("fazer/melhorar meu currículo").
 ---
 
 # Create Resume
 
 **Goal:** a one-page resume in LaTeX, filled with the user's real experience, that a recruiter skimming for 10 seconds understands and that passes ATS keyword filters.
 
-**Starting point:** copy `templates/resume-en.tex` (international roles) or `templates/curriculo-pt-br.tex` (Brazilian market) into the user's folder and fill the copy. The template's layout and `\cventry` macro are the format to keep; its comments are placeholders, not content.
+**Starting point:** copy the template in the user's language if one exists; otherwise copy the closest one, `templates/resume-en.tex` (international roles) or `templates/curriculo-pt-br.tex` (Brazilian market), and adapt `babel` and the section headings to the target language. Non-Latin scripts may need a `fontspec`/XeLaTeX-compatible setup. Put the copy in the user's folder and fill it. The template's layout and `\cventry` macro are the format to keep; its comments are placeholders, not content.
 
 **What a good result looks like:**
 
