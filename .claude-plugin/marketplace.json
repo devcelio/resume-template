@@ -5,7 +5,7 @@
     {
       "name": "latex-resume",
       "source": "./",
-      "description": "Create, tailor and compile clean ATS-friendly LaTeX resumes (English and Brazilian Portuguese)."
+      "description": "Create, tailor and compile clean ATS-friendly LaTeX resumes. Templates ship in English and Brazilian Portuguese but work for any language."
     }
   ]
 }
