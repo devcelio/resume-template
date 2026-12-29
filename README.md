@@ -39,7 +39,7 @@ For PDFs, install [Tectonic](https://tectonic-typesetting.github.io/en-US/instal
 
 ## Without AI
 
-Edit [`resumes/en/resume.tex`](resumes/en/resume.tex) or [`resumes/pt-br/curriculo.tex`](resumes/pt-br/curriculo.tex) and run `tectonic resume.tex`. See the [resume tips](resumes/en/README.md) for writing advice.
+Edit [`resumes/en/resume.tex`](resumes/en/resume.tex) or [`resumes/pt-br/curriculo.tex`](resumes/pt-br/curriculo.tex). From the repository root, run `tectonic resumes/en/resume.tex` for English or `tectonic resumes/pt-br/curriculo.tex` for Brazilian Portuguese. See the [resume tips](resumes/en/README.md) for writing advice.
 
 ## Contributing & support
 
